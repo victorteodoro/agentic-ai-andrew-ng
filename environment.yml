@@ -1,0 +1,53 @@
+name: agentic-ai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python
+  - numpy
+  - jupyter
+
+  # Agent + LLM Tools
+  - aisuite
+  - anthropic
+  - markdown
+  - mistralai
+  - openai
+  - qrcode
+  - textstat
+
+  # Web Framework + API
+  - fastapi
+  - pydantic
+  - python-dotenv
+  - python-multipart
+  - requests
+  - sqlalchemy
+  - uvicorn
+
+  # Notebook Experience
+  - ipywidgets
+  - jupyter_server
+  - nbclassic
+  - notebook
+
+  # Data Analysis / Display (Optional Enhancements)
+  - duckdb
+  - matplotlib
+  - pandas
+  - seaborn
+  - tabulate
+  - tinydb
+
+  # Machine Learning / NLP (Optional Enhancements)
+  - jinja2
+  - psycopg2
+  - scikit-learn
+  - wikipedia
+
+  - pip
+  - pip:
+      - pydantic[email]
+      - docstring-parser
+      - tavily-python>=0.7.12
+      - vertexai
